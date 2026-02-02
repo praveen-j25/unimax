@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNIMAX | Products</title>
+    <link rel="stylesheet" href="css/style.css?v=2.0">
+    <link rel="stylesheet" href="css/product.css?v=2.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+
+
+    <!-- NAVBAR START -->
+    <header class="navbar">
+        <div class="logo">
+            <img src="images/unimaxlogo.png" alt="UNIMAX Logo">
+            <span class="logo-text">UNIMAX</span>
+        </div>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="product.html" class="active">Products</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <!-- HAMBURGER ICON -->
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+    <!-- NAVBAR END -->
+
+    <!-- PRODUCTS HERO -->
+    <section class="products-hero">
+        <div class="hero-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="products-hero-content">
+            <span class="hero-badge">What We Offer</span>
+            <h1>Our Products</h1>
+            <p>Industrial Storage & Workstation Solutions</p>
+        </div>
+    </section>
+
+    <!-- PRODUCT SECTION -->
+    <section class="product-detail-section">
+        
+        <!-- SIDEBAR NAVIGATION -->
+        <aside class="product-sidebar">
+            <div class="sidebar-header">PRODUCTS</div>
+            <nav class="sidebar-menu">
+                <a href="#" class="sidebar-category active" onclick="filterProducts('all')">All Products</a>
+                <a href="#" class="sidebar-category" onclick="filterProducts('workstation')">Work Tables & Benches</a>
+                <a href="#" class="sidebar-category" onclick="filterProducts('storage')">Storage Cabinets</a>
+                <a href="#" class="sidebar-category" onclick="filterProducts('tools')">Tool Trolleys & Boards</a>
+            </nav>
+        </aside>
+
+        <!-- MAIN PRODUCTS AREA -->
+        <main class="product-main">
+            <!-- Sticky Enquiry Button -->
+            <a href="contact.html" class="sticky-enquiry">Enquire Now</a>
+
+            <div class="product-detail-container">
+
+            <!-- PRODUCT 1 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/products/workbench.jpg" alt="UNIMAX Work Table">
+                </div>
+
+                <div class="product-content">
+                    <h1>Work Table</h1>
+
+                    <p class="product-desc">
+                        UNIMAX Work Tables are engineered for heavy-duty industrial environments. Manufactured using high-grade steel with precision welding, they offer superior durability, stability, and workspace efficiency for assembly, inspection, and manufacturing operations.
+                    </p>
+
+                    <div class="product-specs">
+                        <div class="spec-item">Heavy load-bearing capacity</div>
+                        <div class="spec-item">Powder-coated finish</div>
+                        <div class="spec-item">Custom dimensions available</div>
+                        <div class="spec-item">Ideal for workshops</div>
+                    </div>
+
+                    <ul class="product-features">
+                        <li>Load capacity: Up to 500 kg per table</li>
+                        <li>Robust welded steel frame construction</li>
+                        <li>Adjustable leveling feet</li>
+                        <li>Available in multiple sizes and colors</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- PRODUCT 2 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/products/vertical-cabinet.jpg" alt="UNIMAX Vertical Cabinet">
+                </div>
+
+                <div class="product-content">
+                    <h1>Vertical Cabinet</h1>
+
+                    <p class="product-desc">
+                        UNIMAX Vertical Cabinets are designed for efficient storage in industrial settings. Built with high-grade materials, they maximize vertical space utilization and provide secure, organized storage for tools, parts, and materials.
+                    </p>
+
+                    <div class="product-specs">
+                        <div class="spec-item">High-density storage</div>
+                        <div class="spec-item">Smooth sliding panels</div>
+                        <div class="spec-item">Secure locking mechanism</div>
+                        <div class="spec-item">Space-saving design</div>
+                    </div>
+
+                    <ul class="product-features">
+                        <li>Multiple compartments for organization</li>
+                        <li>Weather-resistant powder coating</li>
+                        <li>Anti-tilt safety features</li>
+                        <li>Improves shop-floor efficiency by 40%</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- PRODUCT 3 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/products/product3.jpeg" alt="UNIMAX Work Bench">
+                </div>
+
+                <div class="product-content">
+                    <h1>Work Bench</h1>
+
+                    <p class="product-desc">
+                        UNIMAX Work Benches provide a strong and ergonomic working platform suitable for precision assembly, inspection, and packaging tasks. Designed with worker comfort and productivity in mind for long-duration work sessions.
+                    </p>
+
+                    <div class="product-specs">
+                        <div class="spec-item">Heavy-duty construction</div>
+                        <div class="spec-item">Ergonomic height design</div>
+                        <div class="spec-item">Custom drawer options</div>
+                        <div class="spec-item">Long service life guaranteed</div>
+                    </div>
+
+                    <ul class="product-features">
+                        <li>Adjustable height options (28" to 36")</li>
+                        <li>Integrated tool storage drawers</li>
+                        <li>Non-slip top surface</li>
+                        <li>Suitable for assembly lines and workshops</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- PRODUCT 4 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/products/product4.jpeg" alt="CNC Tools Holder Trolley">
+                </div>
+
+                <div class="product-content">
+                    <h1>CNC Tools Holder Trolley</h1>
+
+                    <p class="product-desc">
+                        UNIMAX CNC Tools Holder Trolleys are designed for efficient storage and retrieval of CNC cutting tools, end mills, and accessories. Mobile design allows easy movement around the workshop while keeping tools organized and accessible.
+                    </p>
+
+                    <div class="product-specs">
+                        <div class="spec-item">Dedicated tool slots</div>
+                        <div class="spec-item">Heavy-duty castor wheels</div>
+                        <div class="spec-item">Mobile and compact design</div>
+                        <div class="spec-item">Tool identification labels</div>
+                    </div>
+
+                    <ul class="product-features">
+                        <li>Holds up to 50+ CNC tools</li>
+                        <li>Ball-bearing castor wheels for smooth movement</li>
+                        <li>Color-coded compartments</li>
+                        <li>Reduces tool searching time by 60%</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- PRODUCT 5 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/products/product5.jpeg" alt="Chip Trolley">
+                </div>
+
+                <div class="product-content">
+                    <h1>Chip Trolley</h1>
+
+                    <p class="product-desc">
+                        UNIMAX Chip Trolleys are designed for efficient and safe handling of metal chips, aluminum shavings, and industrial debris. Heavy-duty construction withstands corrosive materials and harsh manufacturing environments.
+                    </p>
+
+                    <div class="product-specs">
+                        <div class="spec-item">Strong welded construction</div>
+                        <div class="spec-item">Easy maneuverability</div>
+                        <div class="spec-item">Spill-resistant design</div>
+                        <div class="spec-item">Harsh environment rated</div>
+                    </div>
+
+                    <ul class="product-features">
+                        <li>Capacity: 100-200 liters</li>
+                        <li>Stainless steel options available</li>
+                        <li>Magnetic chip separator included</li>
+                        <li>Easy dump mechanism for quick emptying</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- PRODUCT 6 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/products/product6.jpeg" alt="Tools Shadow Board">
+                </div>
+
+                <div class="product-content">
+                    <h1>Tools Shadow Board</h1>
+
+                    <p class="product-desc">
+                        UNIMAX Tools Shadow Boards are designed for efficient organization and easy visual identification of tools. Promotes workplace discipline and reduces tool loss in manufacturing and maintenance departments.
+                    </p>
+
+                    <div class="product-specs">
+                        <div class="spec-item">Visual tool identification</div>
+                        <div class="spec-item">Reduces tool loss</div>
+                        <div class="spec-item">Improves discipline</div>
+                        <div class="spec-item">Custom layouts available</div>
+                    </div>
+
+                    <ul class="product-features">
+                        <li>Holds 50-100 tools per board</li>
+                        <li>Color-coded sections for categories</li>
+                        <li>Wall-mounted or standalone options</li>
+                        <li>Reduces missing tools by 80%</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- PRODUCT 7 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/products/product7.jpeg" alt="Tools Cabinet">
+                </div>
+
+                <div class="product-content">
+                    <h1>Tools Cabinet</h1>
+
+                    <p class="product-desc">
+                        UNIMAX Tools Cabinets are designed for secure storage of valuable tools and equipment. Built with reinforced construction and advanced locking mechanisms to protect your investments and improve workplace safety.
+                    </p>
+
+                    <div class="product-specs">
+                        <div class="spec-item">Heavy-duty drawers</div>
+                        <div class="spec-item">Secure locking system</div>
+                        <div class="spec-item">Smooth drawer operation</div>
+                        <div class="spec-item">Long-lasting performance</div>
+                    </div>
+
+                    <ul class="product-features">
+                        <li>8-12 drawer configurations</li>
+                        <li>Ball-bearing drawer slides</li>
+                        <li>Master key lock system</li>
+                        <li>Powder-coated for corrosion resistance</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- PRODUCT 8 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/products/workbench.jpg" alt="UNIMAX Work Table">
+                </div>
+
+                <div class="product-content">
+                    <h1>Work Table</h1>
+
+                    <p class="product-desc">
+                        UNIMAX Work Tables are engineered for heavy-duty industrial environments. Manufactured using high-grade steel with precision welding, they offer superior durability, stability, and workspace efficiency for assembly, inspection, and manufacturing operations.
+                    </p>
+
+                    <div class="product-specs">
+                        <div class="spec-item">Heavy load-bearing capacity</div>
+                        <div class="spec-item">Powder-coated finish</div>
+                        <div class="spec-item">Custom dimensions available</div>
+                        <div class="spec-item">Ideal for workshops</div>
+                    </div>
+
+                    <ul class="product-features">
+                        <li>Load capacity: Up to 500 kg per table</li>
+                        <li>Robust welded steel frame construction</li>
+                        <li>Adjustable leveling feet</li>
+                        <li>Available in multiple sizes and colors</li>
+                    </ul>
+                </div>
+            </div>
+
+         
+
+            </div>
+        </main>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <!-- Footer Background Shapes -->
+        <div class="footer-shape footer-shape-1"></div>
+        <div class="footer-shape footer-shape-2"></div>
+        <div class="footer-shape footer-shape-3"></div>
+        <div class="footer-shape footer-shape-4"></div>
+        
+        <div class="footer-top">
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <img src="images/unimaxlogo.png" alt="UNIMAX Logo" class="footer-logo">
+                    <p>Industrial-grade storage solutions engineered for modern manufacturing environments. Trusted by 100+ businesses across India.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="index.html"><i class="fas fa-chevron-right"></i> Home</a>
+                    <a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a>
+                    <a href="product.html"><i class="fas fa-chevron-right"></i> Products</a>
+                    <a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a>
+                </div>
+                <div class="footer-products">
+                    <h4>Our Products</h4>
+                    <a href="product.html"><i class="fas fa-chevron-right"></i> Work Tables</a>
+                    <a href="product.html"><i class="fas fa-chevron-right"></i> Work Benches</a>
+                    <a href="product.html"><i class="fas fa-chevron-right"></i> Tool Cabinets</a>
+                    <a href="product.html"><i class="fas fa-chevron-right"></i> CNC Trolleys</a>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>66/1, Athipalayam Road, Chinnavedampatti, Coimbatore - 641049</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+91 9952712332, +91 8925399385</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>unimax_1@yahoo.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <span>Mon - Sat: 9:00 AM - 6:00 PM</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <p>&copy; 2026 UNIMAX. All Rights Reserved.</p>
+                <p>Designed with <i class="fas fa-heart"></i> for Industrial Excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

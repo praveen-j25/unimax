@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNIMAX | Contact Us</title>
+    <link rel="stylesheet" href="css/style.css?v=2.0">
+    <link rel="stylesheet" href="css/contact.css?v=2.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+    <!-- NAVBAR START -->
+    <header class="navbar">
+        <div class="logo">
+            <img src="images/unimaxlogo.png" alt="UNIMAX Logo">
+            <span class="logo-text">UNIMAX</span>
+        </div>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="product.html">Products</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+
+        <!-- HAMBURGER ICON -->
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+    <!-- NAVBAR END -->
+
+    <!-- CONTACT HERO -->
+    <section class="contact-hero">
+        <div class="hero-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="contact-hero-content">
+            <span class="hero-badge">Get In Touch</span>
+            <h1>Contact Us</h1>
+            <p>We'd love to hear from you. Let's build something great together.</p>
+        </div>
+    </section>
+
+    <!-- CONTACT INFO CARDS -->
+    <section class="contact-info-section">
+        <div class="info-cards-container">
+            <div class="info-card">
+                <div class="info-icon">
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <h3>Visit Us</h3>
+                <p><strong>Unit 1:</strong> 66/1, Athipalayam Road, Chinnavedampatti, Near CRI Pumps, Coimbatore - 641049</p>
+                <p><strong>Unit 2:</strong> 1/49/7, Kulukku Thottam, Keeranatham, Coimbatore - 641035</p>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon">
+                    <i class="fas fa-phone-alt"></i>
+                </div>
+                <h3>Call Us</h3>
+                <p>+91 9952712332</p>
+                <p>+91 8925399385</p>
+                <a href="tel:+919952712332" class="info-link">Make a Call →</a>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <h3>Email Us</h3>
+                <p>unimax_1@yahoo.com</p>
+                <a href="mailto:unimax_1@yahoo.com" class="info-link">Send Email →</a>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <h3>Working Hours</h3>
+                <p>Monday - Saturday</p>
+                <p>9:00 AM - 6:00 PM</p>
+                <p class="closed">Sunday Closed</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN CONTACT SECTION -->
+    <section class="contact-main-section">
+        <div class="contact-main-container">
+            
+            <!-- CONTACT FORM -->
+            <div class="contact-form-wrapper">
+                <div class="form-header">
+                    <span class="form-badge">Send Message</span>
+                    <h2>Let's Start a Conversation</h2>
+                    <p>Fill out the form below and we'll get back to you within 24 hours.</p>
+                </div>
+
+                <form action="https://formspree.io/f/xrelojze" method="POST" class="contact-form">
+                    <!-- Formspree hidden fields -->
+                    <input type="hidden" name="_subject" value="New Enquiry - UNIMAX Website">
+                    <input type="hidden" name="_next" value="https://unimax.com/contact.html?success=true">
+                    <input type="text" name="_gotcha" style="display:none">
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-user"></i>
+                                <input type="text" id="name" name="name" placeholder="John Doe" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-envelope"></i>
+                                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-phone"></i>
+                                <input type="tel" id="phone" name="phone" placeholder="+91 99999 99999" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="company">Company Name</label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-building"></i>
+                                <input type="text" id="company" name="company" placeholder="Your Company">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-tag"></i>
+                            <select id="subject" name="subject" required>
+                                <option value="" disabled selected>Select a subject</option>
+                                <option value="product-inquiry">Product Inquiry</option>
+                                <option value="quote-request">Quote Request</option>
+                                <option value="technical-support">Technical Support</option>
+                                <option value="partnership">Partnership Opportunity</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <div class="input-wrapper textarea-wrapper">
+                            <i class="fas fa-comment-dots"></i>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell us about your requirements..." required></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="newsletter">
+                            <span class="checkmark"></span>
+                            Subscribe to our newsletter for updates and offers
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn-submit">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+
+            <!-- MAP SECTION -->
+            <div class="contact-map-wrapper">
+                <div class="map-header">
+                    <span class="form-badge">Our Location</span>
+                    <h2>Find Us Here</h2>
+                    <p>Visit our facility to see our products in action.</p>
+                </div>
+                
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps?q=66/1+Athipalayam+Road+Chinnavedampatti+Near+CRI+Pumps+Coimbatore+641049&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="UNIMAX Location">
+                    </iframe>
+                </div>
+
+                <!-- Quick Connect -->
+                <div class="quick-connect">
+                    <h3>Quick Connect</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link whatsapp" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="social-link facebook" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link instagram" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link linkedin" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="social-link youtube" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="faq-section">
+        <div class="faq-container">
+            <div class="faq-header">
+                <span class="form-badge">FAQ</span>
+                <h2>Frequently Asked Questions</h2>
+                <p>Find answers to common questions about our products and services.</p>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What is your delivery time?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Standard delivery time is 2-3 weeks for most products. Custom orders may take 4-6 weeks depending on specifications. We provide tracking information once your order is shipped.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do you offer customization?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we offer full customization options for all our products. Our engineering team can work with you to create solutions that perfectly fit your specific requirements and workspace dimensions.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What warranty do you provide?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>All UNIMAX products come with a 2-year warranty against manufacturing defects. Extended warranty options are available for additional peace of mind.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do you provide installation services?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we offer professional installation services. Our trained technicians will ensure proper setup and provide guidance on maintenance and usage.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="contact-cta">
+        <div class="cta-content">
+            <h2>Ready to Optimize Your Workspace?</h2>
+            <p>Get a free consultation and quote for your industrial storage needs.</p>
+            <a href="tel:+919952712332" class="cta-btn">
+                <i class="fas fa-phone-alt"></i>
+                <span>Call Now: +91 9952712332</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER START -->
+    <footer class="footer">
+        <!-- Footer Background Shapes -->
+        <div class="footer-shape footer-shape-1"></div>
+        <div class="footer-shape footer-shape-2"></div>
+        <div class="footer-shape footer-shape-3"></div>
+        <div class="footer-shape footer-shape-4"></div>
+        
+        <div class="footer-top">
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <img src="images/unimaxlogo.png" alt="UNIMAX Logo" class="footer-logo">
+                    <p>Industrial-grade storage solutions engineered for modern manufacturing environments. Trusted by 100+ businesses across India.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="index.html"><i class="fas fa-chevron-right"></i> Home</a>
+                    <a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a>
+                    <a href="product.html"><i class="fas fa-chevron-right"></i> Products</a>
+                    <a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a>
+                </div>
+                <div class="footer-products">
+                    <h4>Our Products</h4>
+                    <a href="product.html"><i class="fas fa-chevron-right"></i> Work Tables</a>
+                    <a href="product.html"><i class="fas fa-chevron-right"></i> Work Benches</a>
+                    <a href="product.html"><i class="fas fa-chevron-right"></i> Tool Cabinets</a>
+                    <a href="product.html"><i class="fas fa-chevron-right"></i> CNC Trolleys</a>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>66/1, Athipalayam Road, Chinnavedampatti, Coimbatore - 641049</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+91 9952712332, +91 8925399385</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>unimax_1@yahoo.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <span>Mon - Sat: 9:00 AM - 6:00 PM</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <p>&copy; 2026 UNIMAX. All Rights Reserved.</p>
+                <p>Designed with <i class="fas fa-heart"></i> for Industrial Excellence</p>
+            </div>
+        </div>
+    </footer>
+    <!-- FOOTER END -->
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/919952712332" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/script.js"></script>
+    <script>
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                const isActive = item.classList.contains('active');
+                
+                // Close all other FAQs
+                document.querySelectorAll('.faq-item').forEach(faq => {
+                    faq.classList.remove('active');
+                });
+                
+                // Toggle current FAQ
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+
+        // Form validation visual feedback
+        document.querySelectorAll('.contact-form input, .contact-form textarea, .contact-form select').forEach(input => {
+            input.addEventListener('focus', () => {
+                input.closest('.input-wrapper').classList.add('focused');
+            });
+            
+            input.addEventListener('blur', () => {
+                input.closest('.input-wrapper').classList.remove('focused');
+                if (input.value) {
+                    input.closest('.input-wrapper').classList.add('filled');
+                } else {
+                    input.closest('.input-wrapper').classList.remove('filled');
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
